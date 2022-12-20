@@ -1,4 +1,6 @@
-## Inhoudsopgave
+# Inhoudsopgave
+
+## Beginnen
 
 - [[Opzet en achtergrond]]
 - [[Opstarten]]
