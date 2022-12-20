@@ -19,3 +19,15 @@ Klik in dit window het blauwe tonnetje aan en neem de gegevens over zoals in dez
 Een of meer opties verschijnen dan in het window.
 
 ![image](https://user-images.githubusercontent.com/6144969/208623026-9bccffb8-ca0c-4516-b3c8-b4436d4572ef.png)
+
+Klik een laag aan en kies "Toevoegen aan project".
+
+Sluit het window.
+
+Je hebt nu een laag toegevoegd in QGIS waarmee je kunt werken!
+
+![image](https://user-images.githubusercontent.com/6144969/208623808-f3096f33-dd6d-48a4-b4a5-45e36323d1bd.png)
+
+
+
+
