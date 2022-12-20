@@ -3,7 +3,7 @@
 ## Beginnen
 
 - [[Opzet en achtergrond]]
-- [[Opstarten]]
+- [[Installatie en eerste gebruik]]
 - [[Componenten plaatsen en verbinden]]
 - [[Werken met formules]]
 - [[Component gebied aanpassen]]
